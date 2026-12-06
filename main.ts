@@ -1,3 +1,5 @@
+// make.fun entry — the excuse you blurt out after wiping production.
+// Run it with `node main.ts` and it drops the line into /output/entry.txt.
 // One-liner entry: writes the excuse line to /output/entry.txt
 // Deterministic: no input, no network, no randomness, no clock —
 // the same single line every run, so the grader always sees this excuse.
